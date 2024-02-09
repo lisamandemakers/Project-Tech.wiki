@@ -1,4 +1,4 @@
-## # Procesverslag
+# Procesverslag
 
 ## Inleiding
 In deze wiki ga ik mijn persoonlijke vooruitgangen en proces bijhouden. 
