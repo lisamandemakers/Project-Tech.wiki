@@ -15,21 +15,21 @@ Git is een free en open source version control system: The management of changes
 
 
 **Terms**
-
-> Directory - Folder
-> Terminal - interface where you can put in text commands
-> CLI - Text commands
-> cd - Change directory / folder
-> Repository - Project or the folder place where the project is kept
-> Github - A website to host your repositories online, handig voor samenwerkingen of om je portfolio te laten zien
+* Directory - Folder
+* Terminal - interface where you can put in text commands
+* CLI - Text commands
+* cd - Change directory / folder
+* Repository - Project or the folder place where the project is kept
+* Github - A website to host your repositories online, handig voor samenwerkingen of om je portfolio te laten zien
 
 **Git Commands**
-
 * clone - Bring a repository that is hosted somewhere like Github into a folder on your local machine
 * add - Track your files and changes in Git
 * commit - Save your changes in Git
 * puch - Upload Git commits to a remote repo, like Github
 * pull - Download changes from remote repo to your local machine, the opposite of push.
+
+***
 
 * Github: Changes are shown through colors: Red = deleted, green = added, white = stayed the same. 
 * VSC: Changes are shown through colors: Red arrow = deleted, green = added, blue = small signs on the same line.
