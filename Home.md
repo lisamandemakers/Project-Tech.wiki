@@ -14,6 +14,7 @@ In les 2 zijn we begonnen met het kennismaken van git. Ik had hier nog nooit van
 Git is een free en open source version control system: The management of changes to documents.
 
 **Terms**
+
 Directory - Folder
 Terminal - interface where you can put in text commands
 CLI - Text commands
@@ -22,6 +23,7 @@ Repository - Project or the folder place where the project is kept
 Github - A website to host your repositories online, handig voor samenwerkingen of om je portfolio te laten zien
 
 **Git Commands**
+
 clone - Bring a repository that is hosted somewhere like Github into a folder on your local machine
 add - Track your files and changes in Git
 commit - Save your changes in Git
