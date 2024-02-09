@@ -31,10 +31,12 @@ In les 2 zijn we begonnen met het kennismaken van git. Ik had hier nog nooit van
 * puch - Upload Git commits to a remote repo, like Github
 * pull - Download changes from remote repo to your local machine, the opposite of push.
 
-***
-
+*** Changes
 * Github: Changes are shown through colors: Red = deleted, green = added, white = stayed the same. 
 * VSC: Changes are shown through colors: Red arrow = deleted, green = added, blue = small signs on the same line.
+
+## Les 3
+
 
 
 
