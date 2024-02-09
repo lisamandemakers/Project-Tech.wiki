@@ -15,12 +15,12 @@ Git is een free en open source version control system: The management of changes
 
 **Terms**
 
-Directory - Folder
-Terminal - interface where you can put in text commands
-CLI - Text commands
-cd - Change directory / folder
-Repository - Project or the folder place where the project is kept
-Github - A website to host your repositories online, handig voor samenwerkingen of om je portfolio te laten zien
+> Directory - Folder
+> Terminal - interface where you can put in text commands
+> CLI - Text commands
+> cd - Change directory / folder
+> Repository - Project or the folder place where the project is kept
+> Github - A website to host your repositories online, handig voor samenwerkingen of om je portfolio te laten zien
 
 **Git Commands**
 
